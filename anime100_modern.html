@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnimeUz 2.0 – 100 ta Mashhur Anime</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .card:hover { transform: scale(1.05); transition: transform 0.3s ease; }
+    .gradient-bg { background: linear-gradient(135deg, #1e3a8a, #9333ea); }
+  </style>
+</head>
+<body class="gradient-bg min-h-screen text-white">
+  <header class="backdrop-blur bg-black/30 shadow-lg p-5 sticky top-0 z-50 border-b border-purple-400">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between">
+      <h1 class="text-3xl font-bold text-yellow-300 mb-2 md:mb-0">🎌 AnimeUz 2.0</h1>
+      <input id="search" type="text" placeholder="🔍 Qidiruv..." 
+             class="w-full md:w-80 p-2 rounded-lg text-black focus:outline-none focus:ring-2 focus:ring-yellow-300" 
+             onkeyup="searchAnime()">
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <section id="anime" class="mb-8">
+      <h2 class="text-2xl font-semibold mb-6 text-center">🔥 100 ta Eng Mashhur Anime 🔥</h2>
+      <div id="animeGrid" class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Naruto" alt="Naruto" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">1. Naruto</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Naruto+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Naruto+Shippuden" alt="Naruto Shippuden" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">2. Naruto Shippuden</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Naruto+Shippuden+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Boruto" alt="Boruto" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">3. Boruto</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Boruto+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=One+Piece" alt="One Piece" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">4. One Piece</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=One+Piece+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Attack+on+Titan" alt="Attack on Titan" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">5. Attack on Titan</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Attack+on+Titan+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Demon+Slayer" alt="Demon Slayer" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">6. Demon Slayer</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Demon+Slayer+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Jujutsu+Kaisen" alt="Jujutsu Kaisen" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">7. Jujutsu Kaisen</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Jujutsu+Kaisen+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=My+Hero+Academia" alt="My Hero Academia" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">8. My Hero Academia</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=My+Hero+Academia+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Tokyo+Ghoul" alt="Tokyo Ghoul" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">9. Tokyo Ghoul</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Tokyo+Ghoul+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Death+Note" alt="Death Note" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">10. Death Note</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Death+Note+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Fullmetal+Alchemist:+Brotherhood" alt="Fullmetal Alchemist: Brotherhood" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">11. Fullmetal Alchemist: Brotherhood</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Fullmetal+Alchemist:+Brotherhood+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Hunter+x+Hunter" alt="Hunter x Hunter" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">12. Hunter x Hunter</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Hunter+x+Hunter+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Bleach" alt="Bleach" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">13. Bleach</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Bleach+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Black+Clover" alt="Black Clover" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">14. Black Clover</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Black+Clover+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Chainsaw+Man" alt="Chainsaw Man" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">15. Chainsaw Man</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Chainsaw+Man+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Sword+Art+Online" alt="Sword Art Online" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">16. Sword Art Online</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Sword+Art+Online+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=One+Punch+Man" alt="One Punch Man" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">17. One Punch Man</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=One+Punch+Man+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Fairy+Tail" alt="Fairy Tail" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">18. Fairy Tail</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Fairy+Tail+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Dragon+Ball+Z" alt="Dragon Ball Z" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">19. Dragon Ball Z</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Dragon+Ball+Z+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Dragon+Ball+Super" alt="Dragon Ball Super" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">20. Dragon Ball Super</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Dragon+Ball+Super+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Dorohedoro" alt="Dorohedoro" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">21. Dorohedoro</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Dorohedoro+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Spy+x+Family" alt="Spy x Family" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">22. Spy x Family</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Spy+x+Family+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Re:Zero" alt="Re:Zero" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">23. Re:Zero</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Re:Zero+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=No+Game+No+Life" alt="No Game No Life" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">24. No Game No Life</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=No+Game+No+Life+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Erased" alt="Erased" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">25. Erased</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Erased+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Mob+Psycho+100" alt="Mob Psycho 100" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">26. Mob Psycho 100</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Mob+Psycho+100+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Vinland+Saga" alt="Vinland Saga" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">27. Vinland Saga</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Vinland+Saga+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=The+Seven+Deadly+Sins" alt="The Seven Deadly Sins" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">28. The Seven Deadly Sins</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=The+Seven+Deadly+Sins+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Dr.+Stone" alt="Dr. Stone" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">29. Dr. Stone</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Dr.+Stone+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Code+Geass" alt="Code Geass" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">30. Code Geass</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Code+Geass+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Steins;Gate" alt="Steins;Gate" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">31. Steins;Gate</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Steins;Gate+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Your+Lie+in+April" alt="Your Lie in April" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">32. Your Lie in April</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Your+Lie+in+April+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=A+Silent+Voice" alt="A Silent Voice" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">33. A Silent Voice</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=A+Silent+Voice+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Parasyte" alt="Parasyte" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">34. Parasyte</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Parasyte+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=The+Rising+of+the+Shield+Hero" alt="The Rising of the Shield Hero" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">35. The Rising of the Shield Hero</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=The+Rising+of+the+Shield+Hero+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Overlord" alt="Overlord" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">36. Overlord</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Overlord+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Made+in+Abyss" alt="Made in Abyss" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">37. Made in Abyss</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Made+in+Abyss+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=The+Promised+Neverland" alt="The Promised Neverland" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">38. The Promised Neverland</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=The+Promised+Neverland+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Blue+Lock" alt="Blue Lock" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">39. Blue Lock</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Blue+Lock+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Haikyuu!!" alt="Haikyuu!!" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">40. Haikyuu!!</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Haikyuu!!+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Kuroko+no+Basket" alt="Kuroko no Basket" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">41. Kuroko no Basket</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Kuroko+no+Basket+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Yuri+on+Ice" alt="Yuri on Ice" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">42. Yuri on Ice</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Yuri+on+Ice+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Food+Wars!" alt="Food Wars!" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">43. Food Wars!</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Food+Wars!+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Assassination+Classroom" alt="Assassination Classroom" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">44. Assassination Classroom</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Assassination+Classroom+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Akame+ga+Kill" alt="Akame ga Kill" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">45. Akame ga Kill</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Akame+ga+Kill+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Kill+la+Kill" alt="Kill la Kill" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">46. Kill la Kill</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Kill+la+Kill+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Cowboy+Bebop" alt="Cowboy Bebop" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">47. Cowboy Bebop</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Cowboy+Bebop+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Samurai+Champloo" alt="Samurai Champloo" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">48. Samurai Champloo</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Samurai+Champloo+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Neon+Genesis+Evangelion" alt="Neon Genesis Evangelion" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">49. Neon Genesis Evangelion</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Neon+Genesis+Evangelion+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Trigun" alt="Trigun" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">50. Trigun</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Trigun+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=JoJo's+Bizarre+Adventure" alt="JoJo's Bizarre Adventure" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">51. JoJo's Bizarre Adventure</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=JoJo's+Bizarre+Adventure+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Fate/Zero" alt="Fate/Zero" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">52. Fate/Zero</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Fate/Zero+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Fate/Stay+Night" alt="Fate/Stay Night" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">53. Fate/Stay Night</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Fate/Stay+Night+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Fate/Apocrypha" alt="Fate/Apocrypha" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">54. Fate/Apocrypha</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Fate/Apocrypha+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Gintama" alt="Gintama" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">55. Gintama</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Gintama+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Clannad" alt="Clannad" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">56. Clannad</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Clannad+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Angel+Beats!" alt="Angel Beats!" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">57. Angel Beats!</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Angel+Beats!+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Toradora!" alt="Toradora!" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">58. Toradora!</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Toradora!+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=K-On!" alt="K-On!" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">59. K-On!</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=K-On!+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Love+Live!" alt="Love Live!" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">60. Love Live!</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Love+Live!+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=School+Rumble" alt="School Rumble" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">61. School Rumble</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=School+Rumble+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Hyouka" alt="Hyouka" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">62. Hyouka</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Hyouka+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Kaguya-sama:+Love+is+War" alt="Kaguya-sama: Love is War" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">63. Kaguya-sama: Love is War</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Kaguya-sama:+Love+is+War+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Rent-A-Girlfriend" alt="Rent-A-Girlfriend" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">64. Rent-A-Girlfriend</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Rent-A-Girlfriend+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Nagatoro-san" alt="Nagatoro-san" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">65. Nagatoro-san</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Nagatoro-san+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Uzaki-chan+Wants+to+Hang+Out" alt="Uzaki-chan Wants to Hang Out" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">66. Uzaki-chan Wants to Hang Out</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Uzaki-chan+Wants+to+Hang+Out+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=My+Dress-Up+Darling" alt="My Dress-Up Darling" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">67. My Dress-Up Darling</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=My+Dress-Up+Darling+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Oshi+no+Ko" alt="Oshi no Ko" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">68. Oshi no Ko</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Oshi+no+Ko+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Horimiya" alt="Horimiya" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">69. Horimiya</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Horimiya+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=The+Quintessential+Quintuplets" alt="The Quintessential Quintuplets" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">70. The Quintessential Quintuplets</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=The+Quintessential+Quintuplets+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Nisekoi" alt="Nisekoi" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">71. Nisekoi</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Nisekoi+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=OreGairu" alt="OreGairu" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">72. OreGairu</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=OreGairu+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=The+Pet+Girl+of+Sakurasou" alt="The Pet Girl of Sakurasou" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">73. The Pet Girl of Sakurasou</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=The+Pet+Girl+of+Sakurasou+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=ReLIFE" alt="ReLIFE" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">74. ReLIFE</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=ReLIFE+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Komi+Can't+Communicate" alt="Komi Can't Communicate" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">75. Komi Can't Communicate</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Komi+Can't+Communicate+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Your+Name" alt="Your Name" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">76. Your Name</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Your+Name+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Weathering+With+You" alt="Weathering With You" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">77. Weathering With You</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Weathering+With+You+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Spirited+Away" alt="Spirited Away" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">78. Spirited Away</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Spirited+Away+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Howl's+Moving+Castle" alt="Howl's Moving Castle" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">79. Howl's Moving Castle</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Howl's+Moving+Castle+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Princess+Mononoke" alt="Princess Mononoke" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">80. Princess Mononoke</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Princess+Mononoke+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Castle+in+the+Sky" alt="Castle in the Sky" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">81. Castle in the Sky</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Castle+in+the+Sky+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=My+Neighbor+Totoro" alt="My Neighbor Totoro" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">82. My Neighbor Totoro</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=My+Neighbor+Totoro+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Ponyo" alt="Ponyo" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">83. Ponyo</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Ponyo+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=The+Wind+Rises" alt="The Wind Rises" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">84. The Wind Rises</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=The+Wind+Rises+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Nausicaä+of+the+Valley+of+the+Wind" alt="Nausicaä of the Valley of the Wind" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">85. Nausicaä of the Valley of the Wind</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Nausicaä+of+the+Valley+of+the+Wind+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Paprika" alt="Paprika" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">86. Paprika</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Paprika+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Perfect+Blue" alt="Perfect Blue" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">87. Perfect Blue</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Perfect+Blue+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Akira" alt="Akira" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">88. Akira</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Akira+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Ghost+in+the+Shell" alt="Ghost in the Shell" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">89. Ghost in the Shell</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Ghost+in+the+Shell+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Psycho-Pass" alt="Psycho-Pass" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">90. Psycho-Pass</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Psycho-Pass+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Ergo+Proxy" alt="Ergo Proxy" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">91. Ergo Proxy</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Ergo+Proxy+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Texhnolyze" alt="Texhnolyze" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">92. Texhnolyze</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Texhnolyze+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Monster" alt="Monster" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">93. Monster</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Monster+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Black+Lagoon" alt="Black Lagoon" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">94. Black Lagoon</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Black+Lagoon+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Elfen+Lied" alt="Elfen Lied" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">95. Elfen Lied</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Elfen+Lied+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Hellsing" alt="Hellsing" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">96. Hellsing</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Hellsing+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Trigun+Stampede" alt="Trigun Stampede" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">97. Trigun Stampede</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Trigun+Stampede+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Berserk" alt="Berserk" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">98. Berserk</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Berserk+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Claymore" alt="Claymore" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">99. Claymore</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Claymore+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Bungo+Stray+Dogs" alt="Bungo Stray Dogs" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">100. Bungo Stray Dogs</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Bungo+Stray+Dogs+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+        <div class="card bg-white/10 backdrop-blur-md rounded-2xl shadow-xl overflow-hidden border border-purple-500 hover:border-yellow-300">
+          <img src="https://via.placeholder.com/400x225.png?text=Zom+100" alt="Zom 100" class="w-full h-44 object-cover">
+          <div class="p-4">
+            <h3 class="text-lg font-semibold">101. Zom 100</h3>
+            <p class="text-gray-300 text-sm mb-3">Anime / Series</p>
+            <a href="https://www.youtube.com/results?search_query=Zom+100+trailer" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-black px-3 py-2 rounded-lg text-sm font-medium">Watch Trailer</a>
+          </div>
+        </div>
+    
+      </div>
+    </section>
+    <footer class="mt-8 text-center text-gray-300 border-t border-gray-500 pt-4">
+      <p>© 2025 AnimeUz. Barcha huquqlar himoyalangan.</p>
+    </footer>
+  </main>
+
+  <script>
+    function searchAnime() {
+      const input = document.getElementById('search').value.toLowerCase();
+      const cards = document.querySelectorAll('#animeGrid .card');
+      cards.forEach(card => {
+        const title = card.querySelector('h3').innerText.toLowerCase();
+        card.style.display = title.includes(input) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
